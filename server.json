@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bittee/packopt",
+  "title": "PACKOPT",
+  "description": "Exact <1ms Rust 3D bin-packing, 2026 DIM/Cubic freight tariffs, pallet Ti-Hi & EU PPWR Art. 24.",
+  "version": "2.2.0",
+  "websiteUrl": "https://packopt.xyz",
+  "repository": {
+    "url": "https://github.com/bittee/packopt-mcp",
+    "source": "github",
+    "id": "1487770514"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://packopt.xyz/mcp"
+    }
+  ]
+}

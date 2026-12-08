@@ -1,0 +1,16 @@
+# Smithery configuration for PACKOPT Remote MCP Server
+# Streamable HTTP JSON-RPC 2.0 (protocolVersion: 2025-03-26)
+startCommand:
+  type: http
+  url: https://packopt.xyz/mcp
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        title: PACKOPT API Key (Optional)
+        description: >-
+          Optional Bearer token (pk_free_* or pk_live_*). Omit for zero-auth
+          sandbox access or mint a free 1,000 calls/mo developer key via
+          POST https://packopt.xyz/api/v1/billing/free-key.
+    required: []
