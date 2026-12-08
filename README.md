@@ -10,7 +10,7 @@ Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2026 multi-carrier DIM/
 
 ---
 
-## Free Developer API Key ($0/mo · 1,000 live solves/mo)
+## Free Developer API Key ($0/mo · 100 live solves/mo)
 
 `https://packopt.xyz/mcp` accepts zero-auth sandbox tool calls out of the box. For 1,000 monthly live solves and a persisted workspace (custom cartons, negotiated rate cards, SKU Vault), mint a free `pk_free_*` key with no credit card:
 

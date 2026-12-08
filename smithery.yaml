@@ -11,6 +11,6 @@ startCommand:
         title: PACKOPT API Key (Optional)
         description: >-
           Optional Bearer token (pk_free_* or pk_live_*). Omit for zero-auth
-          sandbox access or mint a free 1,000 calls/mo developer key via
+          sandbox access or mint a free 100 calls/mo developer key via
           POST https://packopt.xyz/api/v1/billing/free-key.
     required: []
