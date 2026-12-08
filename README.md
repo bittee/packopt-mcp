@@ -12,7 +12,7 @@ Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2026 multi-carrier DIM/
 
 ## Free Developer API Key ($0/mo · 100 live solves/mo)
 
-`https://packopt.xyz/mcp` accepts zero-auth sandbox tool calls out of the box. For 1,000 monthly live solves and a persisted workspace (custom cartons, negotiated rate cards, SKU Vault), mint a free `pk_free_*` key with no credit card:
+`https://packopt.xyz/mcp` accepts zero-auth sandbox tool calls out of the box. For 100 monthly live solves and a persisted workspace (custom cartons, negotiated rate cards, SKU Vault), mint a free `pk_free_*` key with no credit card:
 
 ```bash
 curl -sS -X POST https://packopt.xyz/api/v1/billing/free-key \
@@ -57,7 +57,7 @@ Set Authentication to **None** (sandbox) or **API Key → Bearer** with your `pk
 
 ### Antigravity (`mcp_config.json`)
 
-Add to `~/.gemini/config/mcp_config.json`:
+Add to `~/.gemini/antigravity/mcp_config.json`:
 
 ```json
 {
@@ -238,3 +238,8 @@ with urllib.request.urlopen(req) as resp:
 ## License
 
 Metadata and documentation in this repository are released under the [MIT License](LICENSE).
+
+## Interactive 3D Embeds & Video Export
+- Public showcase & snippet builder: `https://packopt.xyz/embed`
+- Embeddable 60 FPS viewer: `https://packopt.xyz/embed/box`
+- Every `POST /api/v1/pack` response returns `embed.url` & `embed.iframe_html` (Pro `$79/mo` & Fleet `$199/mo` include HMAC-signed white-label embeds).
