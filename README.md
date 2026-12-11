@@ -1,12 +1,13 @@
 # PACKOPT Remote MCP Server
 
-Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2026 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
+Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
 
 - **Remote MCP Endpoint:** `https://packopt.xyz/mcp`
 - **Transport:** Streamable HTTP JSON-RPC 2.0 (`protocolVersion: 2025-03-26`)
 - **Local Install Required:** None (connect directly via URL)
 - **Solver Latency:** p50 34 µs on 10,000 synthetic orders (reproducible: `cargo run --release --bin bench_10k`) · 32,904 solves across 32,945 real Olist SKUs with 0 invariant failures · 11/11 verified physics & integer-cent accounting invariants
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://packopt.xyz/.well-known/mcp.json) · [`/openapi.json`](https://packopt.xyz/openapi.json) · [`/llms.txt`](https://packopt.xyz/llms.txt) · [`/llms-full.txt`](https://packopt.xyz/llms-full.txt)
+- **Repository Scope:** This repository contains integration documentation and MCP registry manifests only. The hosted PackOpt optimization engine (Rust solver, API server, billing) is proprietary and is **not** included in this repository.
 
 ---
 
@@ -201,7 +202,7 @@ with urllib.request.urlopen(req) as resp:
 | Domain / Platform | Coverage |
 | --- | --- |
 | **USPS Cubic & Soft-Pack** | DMM 223.1.4.3 quarter-inch downward truncation, Priority Mail Cubic (0.1–0.5 cu ft), Ground Advantage Cubic (0.1–1.0 cu ft), Soft-Pack (`L + W <= 36 in`), 18 in / 20 lb limits |
-| **UPS & FedEx 2026 Tariffs** | 139 DIM divisor (with custom negotiated divisor override `100–250`), Additional Handling Surcharge (AHS: longest > 48 in, 2nd > 30 in, `L+2W+2H > 105 in`, or > 50 lb), Large Package Surcharge (LPS), residential vs commercial |
+| **UPS & FedEx 2027 Tariffs** | 139 DIM divisor (with custom negotiated divisor override `100–250`), Additional Handling Surcharge (AHS: longest > 48 in, 2nd > 30 in, `L+2W+2H > 105 in`, or > 50 lb), Large Package Surcharge (LPS), residential vs commercial |
 | **US Geographic Zones** | Exact US ZIP3 origin-to-destination geographic zone matrix |
 | **EU & UK Carriers** | DHL, DPD, GLS, and Royal Mail tariff & size-tier rules (`EUR`, `GBP`, `CHF`) |
 | **Canada & Australia** | Canada Post (`CAD`) and Australia Post eParcel (`AUD`) postal zone & dimensional rating |
@@ -218,7 +219,7 @@ with urllib.request.urlopen(req) as resp:
 ## Calculators, Comparisons & Reference Docs
 
 **Free Interactive Calculators**
-- [2026 DIM Weight Calculator (UPS, FedEx, USPS Cubic)](https://packopt.xyz/calculators/dim-weight)
+- [2027 DIM Weight Calculator (UPS, FedEx, USPS Cubic)](https://packopt.xyz/calculators/dim-weight)
 - [USPS Cubic & Soft-Pack Calculator (DMM 223.1.4.3)](https://packopt.xyz/calculators/usps-cubic)
 - [Zero-Overhang Pallet Ti-Hi Calculator (GMA, EPAL, UK ISO)](https://packopt.xyz/calculators/pallet-tihi)
 - [EU PPWR Art. 24 50% Empty-Space Calculator](https://packopt.xyz/calculators/eu-ppwr)
