@@ -5,7 +5,7 @@ Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2026 multi-carrier DIM/
 - **Remote MCP Endpoint:** `https://packopt.xyz/mcp`
 - **Transport:** Streamable HTTP JSON-RPC 2.0 (`protocolVersion: 2025-03-26`)
 - **Local Install Required:** None (connect directly via URL)
-- **Solver Latency:** p50 422 µs pure Rust · 11/11 verified physics & integer-cent accounting invariants
+- **Solver Latency:** p50 34 µs on 10,000 synthetic orders (reproducible: `cargo run --release --bin bench_10k`) · 32,904 solves across 32,945 real Olist SKUs with 0 invariant failures · 11/11 verified physics & integer-cent accounting invariants
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://packopt.xyz/.well-known/mcp.json) · [`/openapi.json`](https://packopt.xyz/openapi.json) · [`/llms.txt`](https://packopt.xyz/llms.txt) · [`/llms-full.txt`](https://packopt.xyz/llms-full.txt)
 
 ---
@@ -181,7 +181,7 @@ with urllib.request.urlopen(req) as resp:
 
 ---
 
-## Tools (7)
+## Tools (8)
 
 | Tool | Required Arguments | Purpose |
 | --- | --- | --- |
@@ -192,6 +192,7 @@ with urllib.request.urlopen(req) as resp:
 | `lookup_sku_dimensions` | `query` | Look up exact workspace SKU Vault entry first, falling back to curated median retail packaging dimensions (mm, g, upright lock, fragile padding). |
 | `calculate_pallet_tihi` | `carton_l_mm`, `carton_w_mm`, `carton_h_mm`, `carton_gross_weight_g` | Calculate exact zero-overhang 2D pallet Ti-Hi layer layout (Pure Grid, 2-Block Guillotine, 5-Block Pinwheel), height/weight ceilings, vertical CoG, and pallets required for US GMA, Euro EPAL, UK ISO, or custom pallets. |
 | `audit_ppwr_compliance` | *(optional `order` or `csv`)* | Audit Regulation (EU) 2025/40 PPWR Art. 24(3) ≤50% empty-space ratio compliance on a single order or merchant CSV, quantifying raw-product void % and compliant K-box stock plans. |
+| `pack_mixed_pallet` | `cartons` | Exact 3D mixed-SKU palletization & ocean container / highway trailer load plans (US GMA, Euro EPAL, UK ISO, 20ft/40ft/40ft HC containers, 53ft trailer, or custom) with gravity support, cumulative crush limits, CoG centering, front/rear & left/right axle weight distribution %, and 6-invariant physics verification. |
 
 ---
 
@@ -210,7 +211,7 @@ with urllib.request.urlopen(req) as resp:
 | **ShipStation & EasyPost Splits** | `POST https://packopt.xyz/api/v1/integrations/shipstation/pack` (multi-box split packing + BYOK live rate passthrough) |
 | **WooCommerce / Magento** | `POST https://packopt.xyz/api/v1/integrations/woocommerce/rates` (cart packing & exact integer-bps FX) |
 
-> **Scope note:** PACKOPT is engineered for parcel cartonization (≤70 kg), multi-box split arbitrage, stock box-fleet optimization, EU PPWR compliance, and 2D pallet Ti-Hi layouts. It does not perform 40 ft intermodal ocean container loading or multi-stop FTL truck axle-weight routing.
+> **Scope note:** PACKOPT is engineered for parcel cartonization (≤70 kg), multi-box split arbitrage, stock box-fleet optimization, EU PPWR compliance, 2D pallet Ti-Hi layouts, and mixed 3D pallet / 20ft–40ft ocean container / 53ft trailer load planning with axle weight distribution. It does not perform multi-stop FTL route optimization.
 
 ---
 
