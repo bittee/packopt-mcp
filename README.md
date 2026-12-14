@@ -2,6 +2,8 @@
 
 Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
 
+**Choosing which shipping boxes to reorder?** [Run a free carton check in your browser](https://packopt.xyz/carton-audit). No developer setup required.
+
 - **Remote MCP Endpoint:** `https://packopt.xyz/mcp`
 - **Transport:** Streamable HTTP JSON-RPC 2.0 (`protocolVersion: 2025-03-26`)
 - **Local Install Required:** None (connect directly via URL)
