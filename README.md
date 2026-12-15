@@ -221,10 +221,16 @@ with urllib.request.urlopen(req) as resp:
 ## Calculators, Comparisons & Reference Docs
 
 **Free Interactive Calculators**
+- [2027 UPS 50-lb AHS-Dim & +5.9% GRI Checker (Effective Dec 21, 2026)](https://packopt.xyz/carton-audit)
 - [2027 DIM Weight Calculator (UPS, FedEx, USPS Cubic)](https://packopt.xyz/calculators/dim-weight)
 - [USPS Cubic & Soft-Pack Calculator (DMM 223.1.4.3)](https://packopt.xyz/calculators/usps-cubic)
 - [Zero-Overhang Pallet Ti-Hi Calculator (GMA, EPAL, UK ISO)](https://packopt.xyz/calculators/pallet-tihi)
 - [EU PPWR Art. 24 50% Empty-Space Calculator](https://packopt.xyz/calculators/eu-ppwr)
+- [Glama MCP Connector Listing](https://glama.ai/mcp/connectors/xyz.packopt/packopt)
+
+**Pricing, OEM Source Licensing & Full Acquisition**
+- **Self-Serve SaaS & API:** `$0/mo` Free Dev Key (100 live solves/mo) · **`$49` one-time** Box-Fleet CSV Audit Blueprint (14-day refund guarantee) · **`$79/mo`** Pro API (10,000 live solves/mo) · **`$199/mo`** 3PL Fleet Suite — [View Pricing](https://packopt.xyz/pricing).
+- **For WMS, 3PL Software & EU PPWR Compliance Platforms:** Embed the pure-Rust `packopt-core` 3D cartonization + EU PPWR Art. 24 engine via **OEM Source License (`$1,500` one-time)** or inquire about **Full Asset Acquisition (`$2,500` buyout)** — see the live technical data room at [packopt.xyz/acquire](https://packopt.xyz/acquire) or email `support@packopt.xyz`.
 
 **Honest Comparisons**
 - [PACKOPT vs Paccurate](https://packopt.xyz/compare/paccurate)
