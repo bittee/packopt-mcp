@@ -4,7 +4,7 @@
     "bittee"
   ],
   "name": "PACKOPT",
-  "description": "Exact <1ms Rust 3D bin-packing, 2026 DIM/Cubic freight tariffs, zero-overhang pallet Ti-Hi & EU PPWR Art. 24 compliance.",
+  "description": "Exact <1ms Rust 3D bin-packing, 2027 UPS/FedEx 50-lb AHS-Dim & Cubic freight tariffs, zero-overhang pallet Ti-Hi, mixed 3D pallet/container loading & EU PPWR Art. 24 compliance.",
   "homepage": "https://packopt.xyz",
   "endpoint": "https://packopt.xyz/mcp",
   "transport": [
@@ -38,6 +38,10 @@
     {
       "name": "audit_ppwr_compliance",
       "description": "Audit EU PPWR (Packaging & Packaging Waste Regulation Art. 24(3)) <=50% empty-space ratio compliance on a single order or merchant CSV, quantifying per-parcel raw-product void %, non-compliant order counts, and compliant K-box stock plans."
+    },
+    {
+      "name": "pack_mixed_pallet",
+      "description": "Exact 3D mixed-SKU palletization and ocean container / highway trailer load planning (US GMA, Euro EPAL, UK ISO, 20ft/40ft/40ft HC containers, 53ft trailer) with gravity support, cumulative crush limits, center-of-gravity centering, axle weight distribution %, and 6-invariant physics verification."
     }
   ]
 }

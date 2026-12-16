@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.bittee/packopt",
   "title": "PACKOPT",
-  "description": "Exact <1ms Rust 3D bin-packing, 2026 DIM/Cubic freight tariffs, pallet Ti-Hi & EU PPWR Art. 24.",
-  "version": "2.2.0",
+  "description": "Exact <1ms Rust 3D bin-packing, 2027 UPS/FedEx 50-lb AHS-Dim & Cubic freight tariffs, pallet Ti-Hi, mixed 3D containers & EU PPWR Art. 24.",
+  "version": "2.3.0",
   "websiteUrl": "https://packopt.xyz",
   "repository": {
     "url": "https://github.com/bittee/packopt-mcp",

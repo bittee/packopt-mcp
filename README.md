@@ -1,10 +1,14 @@
 # PACKOPT Remote MCP Server
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bittee/packopt-mcp)
+[![TensorBlock Awesome MCP](https://img.shields.io/badge/Awesome%20MCP%20Servers-TensorBlock%20Merged-111214)](https://github.com/TensorBlock/awesome-mcp-servers)
+[![Glama MCP](https://img.shields.io/badge/Glama-xyz.packopt%2Fpackopt-0F7652)](https://glama.ai/mcp/connectors/xyz.packopt/packopt)
+[![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install-000000?logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=packopt&config=eyJ1cmwiOiJodHRwczovL3BhY2tvcHQueHl6L21jcCJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install-007ACC?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=packopt&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpackopt.xyz%2Fmcp%22%7D)
 
-Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
+Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, mixed 3D pallet/container loading, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
 
-**Choosing which shipping boxes to reorder?** [Run a free carton check in your browser](https://packopt.xyz/carton-audit). No developer setup required.
+**Choosing which shipping boxes to reorder?** [Run a free carton check in your browser](https://packopt.xyz/carton-audit) · [Watch the 48s live walkthrough](https://packopt.xyz/demo-walkthrough/). No developer setup required.
 
 - **Remote MCP Endpoint:** `https://packopt.xyz/mcp`
 - **Transport:** Streamable HTTP JSON-RPC 2.0 (`protocolVersion: 2025-03-26`)
@@ -124,7 +128,40 @@ Guide: [`https://packopt.xyz/mcp/ide-suite`](https://packopt.xyz/mcp/ide-suite)
 
 **n8n:** Add an **MCP Client Tool** node with **Endpoint** `https://packopt.xyz/mcp` and **Transport** `HTTP Streamable` (guide: [`https://packopt.xyz/mcp/n8n-make`](https://packopt.xyz/mcp/n8n-make)).
 
-**curl (JSON-RPC 2.0 `tools/call`):**
+**curl — Zero-Auth 5-Second Test (Dec 21, 2026 UPS 50-lb AHS-Dim Cliff & EU PPWR Art. 24):**
+
+```bash
+# 1. Test a 50×10×10 in (1270×254×254 mm), 14 lb (6350 g) carton against the Dec 21 UPS 50-lb AHS-Dim cliff
+curl -sS -X POST https://packopt.xyz/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "compare_carrier_dim",
+      "arguments": {
+        "outer_l_mm": 1270,
+        "outer_w_mm": 254,
+        "outer_h_mm": 254,
+        "gross_weight_g": 6350,
+        "region": "us",
+        "zone": 5,
+        "is_rigid": true,
+        "residential": true
+      }
+    }
+  }'
+
+# 2. Run a live EU PPWR Art. 24(3) <=50% empty-space fleet compliance audit (sample EU orders)
+curl -sS -X POST https://packopt.xyz/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"audit_ppwr_compliance","arguments":{}}}'
+```
+
+**curl (JSON-RPC 2.0 `calculate_pallet_tihi`):**
 
 ```bash
 curl -sS -X POST https://packopt.xyz/mcp \
