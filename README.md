@@ -1,5 +1,7 @@
 # PACKOPT Remote MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bittee-packopt-mcp-b20b1333/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bittee-packopt-mcp-b20b1333)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bittee/packopt-mcp)
 
 Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/Cubic freight rating, zero-overhang Pallet Ti-Hi layout, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance — exposed as a hosted remote MCP server.
