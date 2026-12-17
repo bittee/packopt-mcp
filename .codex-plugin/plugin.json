@@ -22,5 +22,14 @@
     "ecommerce"
   ],
   "mcpServers": "./.mcp.json",
-  "skills": "./skills"
+  "skills": "./skills",
+  "interface": {
+    "displayName": "PackOpt",
+    "shortDescription": "3D cartonization, 2027 carrier DIM-weight quotes, pallet Ti-Hi, and EU PPWR Art. 24 audits.",
+    "longDescription": "Deterministic pure-Rust 3D bin-packing, multi-carrier 2027 DIM/Cubic rating (UPS 50-lb AHS-Dim, FedEx, USPS, DHL, DPD, GLS), zero-overhang Pallet Ti-Hi, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance over unauthenticated Streamable HTTP MCP.",
+    "developerName": "PackOpt",
+    "category": "Tools & Integrations",
+    "websiteURL": "https://packopt.xyz/mcp",
+    "composerIcon": "./assets/icon.svg"
+  }
 }
