@@ -1,8 +1,11 @@
 # PACKOPT Remote MCP Server
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bittee/packopt-mcp)
-[![TensorBlock Awesome MCP](https://img.shields.io/badge/Awesome%20MCP%20Servers-TensorBlock%20Merged-111214)](https://github.com/TensorBlock/awesome-mcp-servers)
-[![Glama MCP](https://img.shields.io/badge/Glama-xyz.packopt%2Fpackopt-0F7652)](https://glama.ai/mcp/connectors/xyz.packopt/packopt)
+[![Glama MCP](https://img.shields.io/badge/Glama-xyz.packopt%2Fpackopt-0F7652)](https://glama.ai/mcp/servers/bittee/packopt-mcp)
+[![Public APIs](https://img.shields.io/badge/publicapis.dev-Listed-111214)](https://publicapis.dev/resource/packopt/sswkmd6n)
+[![SuperPublic](https://img.shields.io/badge/SuperPublic-Live-0F7652)](https://superpublic.org/tools/packopt)
+[![LibHunt](https://img.shields.io/badge/LibHunt-3D%20Bin%20Packing-111214)](https://www.libhunt.com/r/packopt-mcp)
+[![TensorBlock Awesome MCP](https://img.shields.io/badge/Awesome%20MCP-TensorBlock%20Merged-111214)](https://github.com/TensorBlock/awesome-mcp-servers)
 [![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install-000000?logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=packopt&config=eyJ1cmwiOiJodHRwczovL3BhY2tvcHQueHl6L21jcCJ9)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install-007ACC?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=packopt&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpackopt.xyz%2Fmcp%22%7D)
 
@@ -15,6 +18,7 @@ Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/
 - **Local Install Required:** None (connect directly via URL)
 - **Solver Latency:** p50 34 µs on 10,000 synthetic orders (reproducible: `cargo run --release --bin bench_10k`) · 32,904 solves across 32,945 real Olist SKUs with 0 invariant failures · 11/11 verified physics & integer-cent accounting invariants
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://packopt.xyz/.well-known/mcp.json) · [`/openapi.json`](https://packopt.xyz/openapi.json) · [`/llms.txt`](https://packopt.xyz/llms.txt) · [`/llms-full.txt`](https://packopt.xyz/llms-full.txt)
+- **Copy-Paste REST, Shopify CarrierService & WooCommerce Starters:** [`bittee/packopt-api-examples`](https://github.com/bittee/packopt-api-examples)
 - **Repository Scope:** This repository contains integration documentation and MCP registry manifests only. The hosted PackOpt optimization engine (Rust solver, API server, billing) is proprietary and is **not** included in this repository.
 
 ---
