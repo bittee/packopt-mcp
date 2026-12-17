@@ -1,0 +1,26 @@
+{
+  "name": "packopt",
+  "version": "2.3.1",
+  "description": "Deterministic pure-Rust 3D bin-packing, US/EU carrier DIM-weight quotes, pallet Ti-Hi, and EU PPWR Article 24 empty-space auditing via Streamable HTTP MCP.",
+  "author": {
+    "name": "PackOpt",
+    "email": "support@packopt.xyz",
+    "url": "https://packopt.xyz"
+  },
+  "homepage": "https://packopt.xyz/mcp",
+  "repository": "https://github.com/bittee/packopt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "logistics",
+    "shipping",
+    "3d-bin-packing",
+    "cartonization",
+    "dim-weight",
+    "palletizing",
+    "eu-ppwr",
+    "ecommerce"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
+}
