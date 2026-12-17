@@ -7,7 +7,7 @@
 [![Dev Resources](https://img.shields.io/badge/devresourc.es-Listed-111214)](https://devresourc.es)
 [![SuperPublic](https://img.shields.io/badge/SuperPublic-Live-0F7652)](https://superpublic.org/tools/packopt)
 [![LibHunt](https://img.shields.io/badge/LibHunt-3D%20Bin%20Packing-111214)](https://www.libhunt.com/r/packopt-mcp)
-[![TensorBlock Awesome MCP](https://img.shields.io/badge/Awesome%20MCP-5%20Lists%20Merged-111214)](https://github.com/TensorBlock/awesome-mcp-servers)
+[![TensorBlock Awesome MCP](https://img.shields.io/badge/Awesome%20MCP-6%20Lists%20Merged-111214)](https://github.com/TensorBlock/awesome-mcp-servers)
 [![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install-000000?logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=packopt&config=eyJ1cmwiOiJodHRwczovL3BhY2tvcHQueHl6L21jcCJ9)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install-007ACC?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=packopt&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpackopt.xyz%2Fmcp%22%7D)
 
@@ -18,7 +18,7 @@ Deterministic, sub-millisecond pure-Rust 3D bin-packing, 2027 multi-carrier DIM/
 - **Remote MCP Endpoint:** `https://packopt.xyz/mcp`
 - **Transport:** Streamable HTTP JSON-RPC 2.0 (`protocolVersion: 2025-03-26`)
 - **Local Install Required:** None (connect directly via URL)
-- **Solver Latency:** p50 34 µs on 10,000 synthetic orders (reproducible: `cargo run --release --bin bench_10k`) · 32,904 solves across 32,945 real Olist SKUs with 0 invariant failures · 11/11 verified physics & integer-cent accounting invariants
+- **Verified Scale & Latency (`bench_1m`):** **1,297,288 real-SKU orders evaluated / 972,681 full 3D solves in 17.68 s** on 16 vCPUs (`98 MB` peak RSS, **`0 / 972,681` invariant failures** across 11 physics & integer-cent checks) — full 98,644 unmodified Kaggle Olist orders at **375K–602K orders/sec** (`p50 20–31 µs`, `p99 87–180 µs`) + **1,000,000 multi-item US baskets** at **60.8K orders/sec** (`17.43%` / `$8.86M` net savings)
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://packopt.xyz/.well-known/mcp.json) · [`/openapi.json`](https://packopt.xyz/openapi.json) · [`/llms.txt`](https://packopt.xyz/llms.txt) · [`/llms-full.txt`](https://packopt.xyz/llms-full.txt)
 - **Copy-Paste REST, Shopify, WooCommerce, n8n & 3PL Big & Bulky / FBA Starters:** [`bittee/packopt-api-examples`](https://github.com/bittee/packopt-api-examples)
 - **Agent Skill & Codex Plugin:** `npx -y skills add bittee/packopt-mcp --skill packopt` ([Skills Directory — Security Grade A 100/100](https://www.skillsdirectory.com/skills/bittee-packopt) · HOL Plugin Scanner `95/100 A`)
