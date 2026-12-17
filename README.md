@@ -1,7 +1,7 @@
 # PACKOPT Remote MCP Server
 
+[![bittee/packopt-mcp MCP server](https://glama.ai/mcp/servers/bittee/packopt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bittee/packopt-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bittee/packopt-mcp)
-[![Glama MCP](https://img.shields.io/badge/Glama-xyz.packopt%2Fpackopt-0F7652)](https://glama.ai/mcp/servers/bittee/packopt-mcp)
 [![Public APIs](https://img.shields.io/badge/publicapis.dev-Listed-111214)](https://publicapis.dev/resource/packopt/sswkmd6n)
 [![SuperPublic](https://img.shields.io/badge/SuperPublic-Live-0F7652)](https://superpublic.org/tools/packopt)
 [![LibHunt](https://img.shields.io/badge/LibHunt-3D%20Bin%20Packing-111214)](https://www.libhunt.com/r/packopt-mcp)
