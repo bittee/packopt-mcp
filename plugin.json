@@ -28,7 +28,16 @@
     "longDescription": "Deterministic pure-Rust 3D bin-packing, multi-carrier 2027 DIM/Cubic rating (UPS 50-lb AHS-Dim, FedEx, USPS, DHL, DPD, GLS), zero-overhang Pallet Ti-Hi, and Regulation (EU) 2025/40 PPWR Art. 24 empty-space compliance over unauthenticated Streamable HTTP MCP.",
     "developerName": "PackOpt",
     "category": "Tools & Integrations",
+    "capabilities": [
+      "Read"
+    ],
     "websiteURL": "https://packopt.xyz/mcp",
-    "composerIcon": "./assets/icon.svg"
+    "privacyPolicyURL": "https://packopt.xyz/privacy",
+    "termsOfServiceURL": "https://packopt.xyz/terms",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": [
+      "./assets/workbench.png"
+    ]
   }
 }

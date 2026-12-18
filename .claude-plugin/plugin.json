@@ -1,0 +1,28 @@
+{
+  "name": "packopt",
+  "version": "2.3.1",
+  "description": "Deterministic pure-Rust 3D bin-packing, 2027 carrier DIM-weight rating (UPS 50-lb AHS-Dim, FedEx, USPS Cubic, DHL, DPD, GLS), zero-overhang Pallet Ti-Hi, and EU PPWR Article 24 empty-space compliance over unauthenticated Streamable HTTP MCP.",
+  "author": {
+    "name": "PackOpt",
+    "email": "support@packopt.xyz",
+    "url": "https://packopt.xyz"
+  },
+  "homepage": "https://packopt.xyz/mcp",
+  "repository": "https://github.com/bittee/packopt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "logistics",
+    "shipping",
+    "3d-bin-packing",
+    "cartonization",
+    "dim-weight",
+    "palletizing",
+    "eu-ppwr",
+    "ecommerce",
+    "supply-chain",
+    "claude-code"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
+}
